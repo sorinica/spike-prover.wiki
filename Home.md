@@ -6,7 +6,7 @@ SPIKE is an automated theorem prover using (first-order) formula-based Noetheria
  
 ### CONTACT
 
-SPIKE is currently developed by [Sorin Stratulat] (http://sites.google.com/site/sorinica/). The [first version] (http://www.loria.fr/equipes/cassis/softwares/spike/)  has been done by  [A. Bouhoula](mailto:adel.bouhoula@supcom.rnu.tn) and [M. Rusinowitch] (http://www.loria.fr/~rusi).
+SPIKE is currently developed by [Sorin Stratulat] (http://sites.google.com/site/sorinica/). The [first version] (http://www.loria.fr/equipes/cassis/softwares/spike/)  has been done by  [Adel Bouhoula](mailto:adel.bouhoula@supcom.rnu.tn) and [Michaël Rusinowitch] (http://www.loria.fr/~rusi).
 
 You can contact [Sorin] (mailto:sorin.stratulat@univ-lorraine.fr) for any questions. 
 

@@ -14,8 +14,8 @@ You can contact [Sorin] (mailto:sorin.stratulat@univ-lorraine.fr) for any questi
 
 SPIKE's user manual is under development. If you don't want to wait until its release, you can find below a list of recent publications (starting from 2000) about or related to SPIKE. This list is NOT exhaustive.
 
-   * Stratulat, S. (2014). Implementing reasoning modules in implicit induction theorem provers. In SYNASC 2014: Proceedings of the 16th International Symposium on Symbolic and Numeric Algorithms for Scientific Computing. to appear.
-   * Aoto, T. and Stratulat, S. (2014). Decision procedures for proving inductive theorems without induction. In Proc. of the 16th International Symposium on Principles and Practice of Declarative Programming (PPDP 2014), pages 237–248.
+   * Stratulat, S. (2014). Implementing reasoning modules in implicit induction theorem provers. In SYNASC 2014: Proceedings of the 16th International Symposium on Symbolic and Numeric Algorithms for Scientific Computing. IEEE press, pages 133-140.
+   * Aoto, T. and Stratulat, S. (2014). Decision procedures for proving inductive theorems without induction. In Proc. of the 16th International Symposium on Principles and Practice of Declarative Programming (PPDP 2014). ACM press, pages 237–248.
    * Henaien, A. and Stratulat, S. (2013) Performing Implicit Induction Reasoning with Certifying Proof Environments. SCSS 2013 (4th International Symposium on Symbolic Computation in Software Science), volume 122 of Electronic Proceedings in Theoretical Computer Science, pages 97-108.
    * Stratulat, S. (2012) A Unified View of Induction Reasoning for First-Order Logic. In Turing-100 (The Alan Turing Centenary Conference), volume 10 of EPiC Series, pages 326-352. (received one of the 'Best Paper' awards)
    * Stratulat, S. and Demange, V. (2011) Automated Certification of Implicit Induction Proofs. In CPP'2011 (First International Conference on Certified Programs and Proofs), volume 7086 of LNCS, pages 37-53. Springer.

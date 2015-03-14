@@ -2,16 +2,8 @@
 
 SPIKE is an automated theorem prover using (first-order) formula-based Noetherian induction. It is written in [http://caml.inria.fr/ocaml/index.fr.html Objective Caml].
 
-To get the prover, run the command
-
-{{{svn checkout https://spike-prover.googlecode.com/svn/ spike-prover-read-only}}}
-
-then read the README file from the `trunk' directory.
- 
 
 *NEW !!!  Spike can be called from the Coq proof assistant using a tactic that automatically performs lazy and mutual induction. We provide a zip file with the [http://lita.sciences.univ-metz.fr/%7Estratula/spike/CoqSpecs2.zip Coq scripts]  using this tactic.   
-
-SPIKE's user manual is under development. If you don't want to wait until its release, you can find below a list of recent publications (starting from 2000) about or related to SPIKE. This list is NOT exhaustive.
  
 =CONTACT=
 
@@ -21,7 +13,9 @@ You can contact [mailto:stratulat@univ-metz.fr Sorin] for any questions.
 
 [http://sites.google.com/site/sorinica/ http://sites.google.com/site/sorinica/_/rsrc/1212497114149/config/app/images/customLogo/customLogo.gif?revision=1]
 
-=PUBLICATIONS (under construction)=
+=MANUAL (under construction)=
+
+SPIKE's user manual is under development. If you don't want to wait until its release, you can find below a list of recent publications (starting from 2000) about or related to SPIKE. This list is NOT exhaustive.
 
    
    # Stratulat, S. (2014). Implementing reasoning modules in implicit induction theorem provers. In SYNASC 2014: Proceedings of the 16th International Symposium on Symbolic and Numeric Algorithms for Scientific Computing. to appear.

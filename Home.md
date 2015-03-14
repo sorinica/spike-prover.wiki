@@ -57,6 +57,6 @@ SPIKE's user manual is under development. If you don't want to wait until its re
 
 ## SOME PUBLICATIONS BEFORE 2000
 
-    * A. Bouhoula (1997) Automated Theorem Proving by Test Set Induction. J. Symb. Comput., 23(1):47-77.  
-    * A. Bouhoula and M. Rusinowitch (1995) SPIKE: A System for Automatic Inductive Proofs. In Algebraic Methodology and Software Technology, 4th International Conference, AMAST '95, Montreal, Canada, July 3-7, 1995, Springer, pages 576-577.  
-    * A. Bouhoula, E. Kounalis and M. Rusinowitch (1995) Automated Mathematical Induction. J. Log. Comput., 5(5):631-668. 
+   * A. Bouhoula (1997) Automated Theorem Proving by Test Set Induction. J. Symb. Comput., 23(1):47-77.  
+   * A. Bouhoula and M. Rusinowitch (1995) SPIKE: A System for Automatic Inductive Proofs. In Algebraic Methodology and Software Technology, 4th International Conference, AMAST '95, Montreal, Canada, July 3-7, 1995, Springer, pages 576-577.  
+   * A. Bouhoula, E. Kounalis and M. Rusinowitch (1995) Automated Mathematical Induction. J. Log. Comput., 5(5):631-668. 

@@ -6,7 +6,7 @@ SPIKE can be called from the Coq proof assistant using a tactic that automatical
  
 ### CONTACT
 
-SPIKE is currently developed by [Sorin Stratulat](http://sites.google.com/site/sorinica/). The [first version](http://www.loria.fr/equipes/cassis/softwares/spike/)  has been done by  [Adel Bouhoula](mailto:adel.bouhoula@supcom.rnu.tn) and [Michaël Rusinowitch](mailto:rusi@loria.fr).
+SPIKE is currently developed by [Sorin Stratulat](https://members.loria.fr/SStratulat/). The [first version](http://www.loria.fr/equipes/cassis/softwares/spike/)  has been done by  [Adel Bouhoula](mailto:adel.bouhoula@supcom.rnu.tn) and [Michaël Rusinowitch](mailto:rusi@loria.fr).
 
 You can contact [Sorin](mailto:sorin.stratulat@univ-lorraine.fr) for any questions. 
 

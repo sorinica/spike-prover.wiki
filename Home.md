@@ -1,14 +1,14 @@
 ### The SPIKE Prover
 
-SPIKE is an automated theorem prover using (first-order) formula-based Noetherian induction. It is written in [Objective Caml] (http://caml.inria.fr/ocaml/index.fr.html).
+SPIKE is an automated theorem prover using (first-order) formula-based Noetherian induction. It is written in [Objective Caml](http://caml.inria.fr/ocaml/index.fr.html)].
 
-**NEW !!!**  Spike can be called from the Coq proof assistant using a tactic that automatically performs lazy and mutual induction. We provide a zip file with the [Coq scripts] (http://lita.sciences.univ-metz.fr/%7Estratula/spike/CoqSpecs2.zip) using this tactic.   
+**NEW !!!**  Spike can be called from the Coq proof assistant using a tactic that automatically performs lazy and mutual induction. We provide a zip file with the [Coq scripts](http://lita.sciences.univ-metz.fr/%7Estratula/spike/CoqSpecs2.zip) using this tactic.   
  
 ### CONTACT
 
-SPIKE is currently developed by [Sorin Stratulat] (http://sites.google.com/site/sorinica/). The [first version] (http://www.loria.fr/equipes/cassis/softwares/spike/)  has been done by  [Adel Bouhoula](mailto:adel.bouhoula@supcom.rnu.tn) and [Michaël Rusinowitch] (http://www.loria.fr/~rusi).
+SPIKE is currently developed by [Sorin Stratulat] (http://sites.google.com/site/sorinica/). The [first version] (http://www.loria.fr/equipes/cassis/softwares/spike/)  has been done by  [Adel Bouhoula](mailto:adel.bouhoula@supcom.rnu.tn) and [Michaël Rusinowitch](mailto:rusi@loria.fr).
 
-You can contact [Sorin] (mailto:sorin.stratulat@univ-lorraine.fr) for any questions. 
+You can contact [Sorin](mailto:sorin.stratulat@univ-lorraine.fr) for any questions. 
 
 ### MANUAL (under construction)
 

@@ -2,11 +2,11 @@
 
 SPIKE is an automated theorem prover using (first-order) formula-based Noetherian induction. It is written in [Objective Caml](http://caml.inria.fr/ocaml/index.fr.html).
 
-SPIKE can be called from the Coq proof assistant using a tactic that automatically performs lazy and mutual induction. We provide a zip file with the [Coq scripts](http://lita.sciences.univ-metz.fr/%7Estratula/spike/CoqSpecs2.zip) using this tactic.   
+SPIKE can be called from the Coq proof assistant using a tactic that automatically performs lazy and mutual induction. We provide a zip file with the [Coq scripts](http://lita.univ-lorraine.fr/%7Estratula/spike/CoqSpecs2.zip) using this tactic.   
  
 ### CONTACT
 
-SPIKE is currently developed by [Sorin Stratulat](https://members.loria.fr/SStratulat/). The [first version](http://www.loria.fr/equipes/cassis/softwares/spike/)  has been done by  [Adel Bouhoula](mailto:adel.bouhoula@supcom.rnu.tn) and [Michaël Rusinowitch](mailto:rusi@loria.fr).
+SPIKE is currently developed by [Sorin Stratulat](https://members.loria.fr/SStratulat/). A previous version  has been done by  [Adel Bouhoula](mailto:adel.bouhoula@supcom.rnu.tn) and [Michaël Rusinowitch](mailto:rusi@loria.fr).
 
 You can contact [Sorin](mailto:sorin.stratulat@univ-lorraine.fr) for any questions. 
 

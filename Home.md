@@ -14,6 +14,7 @@ You can contact [Sorin](mailto:sorin.stratulat@univ-lorraine.fr) for any questio
 
 SPIKE's user manual is under development. If you don't want to wait until its release, you can find below a list of recent publications (starting from 2000) about or related to SPIKE. This list is NOT exhaustive.
 
+   * Stratulat, S. (2020). SPIKE, an automatic theorem prover - revisited. SYNASC 2020:  Proceedings of the 22th International Symposium on Symbolic and Numeric Algorithms for Scientific Computing. IEEE press, pages 93-96.
    * Stratulat, S. (2017). Mechanically certifying formula-based Noetherian induction reasoning. J. Symb. Comput., 80(Part 1):209-249.
    * Stratulat, S. (2014). Implementing reasoning modules in implicit induction theorem provers. In SYNASC 2014: Proceedings of the 16th International Symposium on Symbolic and Numeric Algorithms for Scientific Computing. IEEE press, pages 133-140.
    * Aoto, T. and Stratulat, S. (2014). Decision procedures for proving inductive theorems without induction. In Proc. of the 16th International Symposium on Principles and Practice of Declarative Programming (PPDP 2014). ACM press, pages 237–248.
